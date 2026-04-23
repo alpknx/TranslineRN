@@ -1,0 +1,119 @@
+{
+  "common": {
+    "continue": "Continue",
+    "next": "Next",
+    "back": "Back",
+    "save": "Save",
+    "saveDraft": "Save draft",
+    "finish": "Finish",
+    "edit": "Edit",
+    "logout": "Log out",
+    "loading": "Loading..."
+  },
+  "language": {
+    "title": "Language",
+    "ru": "RU",
+    "en": "EN"
+  },
+  "phone": {
+    "title": "Sign in",
+    "subtitle": "Enter your phone number to continue",
+    "label": "Phone number",
+    "placeholder": "+7 (___) ___-__-__",
+    "errors": {
+      "required": "Enter a phone number",
+      "invalid": "Invalid phone number"
+    }
+  },
+  "role": {
+    "title": "Choose your role",
+    "subtitle": "How do you plan to use the app?",
+    "customer": {
+      "title": "As customer",
+      "description": "Place orders and track deliveries"
+    },
+    "carrier": {
+      "title": "As carrier",
+      "description": "Accept orders and earn from deliveries"
+    }
+  },
+  "sms": {
+    "title": "Confirm phone number",
+    "subtitle": "We sent a code to {{phone}}",
+    "resendIn": "Resend in {{seconds}}s",
+    "resend": "Resend",
+    "errors": {
+      "wrongCode": "Wrong code. Try again.",
+      "incomplete": "Enter a 6-digit code"
+    }
+  },
+  "registration": {
+    "title": "Registration",
+    "section": {
+      "user": "User data",
+      "id": "ID document",
+      "carrier": "Carrier data"
+    },
+    "fields": {
+      "fullName": "Full name",
+      "dateOfBirth": "Date of birth",
+      "citizenship": "Citizenship",
+      "phone": "Phone",
+      "iin": "IIN",
+      "idSeriesNumber": "ID series / number",
+      "idIssueDate": "Issue date",
+      "idIssuedBy": "Issued by",
+      "licenseNumber": "Driver license number",
+      "licenseCategory": "Category",
+      "licenseIssueDate": "License issue date"
+    },
+    "draftSaved": "Draft saved",
+    "draftRestored": "Draft restored"
+  },
+  "profile": {
+    "title": "Profile",
+    "role": "Role",
+    "roles": {
+      "customer": "Customer",
+      "carrier": "Carrier"
+    },
+    "createdAt": "Registered on"
+  },
+  "citizenship": {
+    "KZ": "Kazakhstan",
+    "RU": "Russia",
+    "BY": "Belarus",
+    "UZ": "Uzbekistan",
+    "KG": "Kyrgyzstan",
+    "TJ": "Tajikistan",
+    "OTHER": "Other"
+  },
+  "licenseCategory": {
+    "A": "A — motorcycles",
+    "B": "B — cars",
+    "C": "C — trucks",
+    "D": "D — buses",
+    "BE": "BE — car with trailer",
+    "CE": "CE — truck with trailer",
+    "DE": "DE — bus with trailer"
+  },
+  "errors": {
+    "required": "Required",
+    "tooShort": "Too short",
+    "tooLong": "Too long",
+    "fullNameInvalid": "Enter first and last name",
+    "dobFuture": "Date cannot be in the future",
+    "dobTooYoung": "You must be at least 18",
+    "dobTooOld": "You must be under 65",
+    "iinFormat": "IIN must be 12 digits",
+    "iinChecksum": "Invalid IIN checksum",
+    "idSeriesFormat": "Invalid format, e.g. AB1234567",
+    "dateFuture": "Date cannot be in the future",
+    "licenseNumberFormat": "Enter a valid license number",
+    "selectValue": "Select a value"
+  },
+  "placeholders": {
+    "selectDate": "Select date",
+    "selectOption": "Select..."
+  }
+}
